@@ -1,0 +1,2 @@
+# yess
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dynamic-Hub/Free-s/main/Basketball-Legends.lua"))()
